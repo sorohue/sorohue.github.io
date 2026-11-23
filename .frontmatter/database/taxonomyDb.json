@@ -5,8 +5,10 @@
       "CP Review",
       "Codeforces",
       "ETC",
+      "Game",
       "PS",
       "Staff",
+      "non-PS",
       "test"
     ],
     "tags": [
@@ -64,6 +66,7 @@
       "li chao tree",
       "linear algebra",
       "linearity of expectation",
+      "lp",
       "math",
       "mcmf",
       "mfmc",

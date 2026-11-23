@@ -55,6 +55,7 @@ lgv: LGV
 li chao tree: 리-차오 트리
 linear algebra: 선형대수
 linearity of expectation: 기댓값의 선형성
+lp: 선형 계획법
 math: 수학
 mcmf: 최소 비용 최대 유량
 mfmc: 최대 유량 = 최소 컷 정리
