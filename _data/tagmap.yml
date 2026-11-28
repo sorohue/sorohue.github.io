@@ -2,6 +2,7 @@
 ad hoc: 애드 혹
 aho corasick: 아호-코라식
 backtracking: 백트래킹
+bbst: BBST
 bcc: 이중 연결 요소
 bfs: 너비 우선 탐색
 binary search: 이분 탐색
@@ -85,7 +86,6 @@ smaller to larger: 작은 집합에서 큰 집합으로 합치는 테크닉
 sorting: 정렬
 sos dp: 부분집합의 합 DP (Sum Over Subsets; SOS)
 sparse table: 희소 배열
-splay tree: 스플레이 트리
 sprague grundy: 스프라그-그런디 정리
 stack: 스택
 stoer wagner: 스토어-바그너
